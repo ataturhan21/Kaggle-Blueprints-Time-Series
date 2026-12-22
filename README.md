@@ -1,14 +1,18 @@
 # Kaggle Blueprints: Time Series
 
+**No live demo yet:** this repository holds only references and a plan, with no program to run. See [what is proven, and what is not](docs/what-is-proven.md).
+
 A workspace for time-series forecasting references and future notebook blueprints.
 
 ## Current contents
 
-The current branch contains this README and its reference list on tabular-data performance, memory optimization, Keras, and PyCaret.
+The current branch contains this README, its reference list and a proof page. The references are about tabular-data performance, memory optimization, Keras, and PyCaret.
 
 Forecasting notebooks, datasets, dependency manifests, and trained models are not included yet. There is no runnable forecasting pipeline in this repository.
 
 ## References
+
+The titles are the authors' own; nothing in this repository measures their claims.
 
 - [Never worry about optimization: process GBs of tabular data 25x faster with no-code pandas](https://towardsdatascience.com/never-worry-about-optimization-process-gbs-of-tabular-data-25x-faster-with-no-code-pandas-e85ede4c37d5)
 - [Seven killer memory optimization techniques every pandas user should know](https://towardsdatascience.com/seven-killer-memory-optimization-techniques-every-pandas-user-should-know-64707348ab20)
